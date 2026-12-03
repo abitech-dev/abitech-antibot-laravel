@@ -60,14 +60,14 @@ Antes de entregar, las tres sin errores.
 
 ## 5. Configuración de Claude Code
 
-Dónde va cada pieza, `core/06`; cómo se escribe, `core/08`. Proyecto en
-**modo compartido**. `CLAUDE.md` y `.claude/` se versionan aquí, y su
-versión vive en el repositorio privado `abitech-dev/_claude`, con el
-`stack` declarado en su `claude-sync.json`.
+Dónde va cada pieza, `core/06`; cómo se escribe, `core/08`. Proyecto en **modo
+compartido**. `CLAUDE.md` y `.claude/` se versionan aquí para el equipo.
+Dónde se guarda su versión y cómo se sincroniza, en `CLAUDE.local.md`, que no
+se versiona.
 
 - `rules/core/`, `agents/`, `hooks/*.py` y las skills son copia de la base
-  global. Se editan en `~/.claude` y llegan con `sync.py guardar global` y
-  luego `sync.py restaurar abitech-antibot-laravel`.
+  global. No se editan aquí; el cambio va a la base y llega al restaurar el
+  proyecto.
 - `tech/laravel-package.md` es la misma de los demás paquetes Composer.
 - Una buena práctica que convenga fijar se propone como cambio en su
   regla; nunca se aplica en silencio.
