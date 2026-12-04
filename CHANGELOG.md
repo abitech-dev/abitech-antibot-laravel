@@ -6,6 +6,8 @@ Todos los cambios de este paquete se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+## [1.1.0] - 2026-12-04
+
 ### Seguridad
 
 - `guzzlehttp/guzzle` exige 7.15.2 o 8.0.1 como mínimo, que cierran
