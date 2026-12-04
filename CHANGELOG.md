@@ -6,6 +6,12 @@ Todos los cambios de este paquete se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+### Seguridad
+
+- `guzzlehttp/guzzle` exige 7.15.2 o 8.0.1 como mínimo, que cierran
+  GHSA-v5mv-p594-2x33 y los avisos medios de cookies y proxy. Guzzle 6 deja
+  de aceptarse porque no recibe esos parches.
+
 ## [1.0.1] - 2026-11-15
 
 ### Cambiado
